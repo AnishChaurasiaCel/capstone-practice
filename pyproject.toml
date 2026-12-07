@@ -1,0 +1,14 @@
+[tool.pytest.ini_options]
+testpaths = ["."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.mypy]
+files = ["httpclient.py", "test_httpclient.py"]
+disallow_untyped_defs = true
+check_untyped_defs = true
+warn_unused_ignores = true
